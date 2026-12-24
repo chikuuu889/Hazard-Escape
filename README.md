@@ -11,6 +11,8 @@
 - **Development Type:** Individual Project
 - **Role:** Game Programmer
 
+## GamePlay Video 
+https://drive.google.com/file/d/1FGifbW1S8glEplSQNZQ-DS-lwVuW7M-J/view?usp=sharing
 ## ⚙️ Implemented Features
 
 - Third-person player movement
